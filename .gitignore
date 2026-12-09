@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pyc
+*.log
+*.zip
+*.tmp
+.env*
+backup*/
+date-pack-ten/
+tools/data/*
+!tools/data/sources.json

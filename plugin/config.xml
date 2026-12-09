@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8"?><extension><information><name>日历屏保</name><version>1.7.1</version><author>Z</author><id>CalendarNativeControl</id></information><menus><menu type="json" dynamic="true">menu.json</menu></menus></extension>

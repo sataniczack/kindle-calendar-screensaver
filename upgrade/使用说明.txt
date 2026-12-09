@@ -1,0 +1,6 @@
+日历屏保 v1.7.1：仅适用于已装 v1.7 且基线校验通过的 Kindle Paperwhite 4。
+先退出 KOReader，在 KUAL 关闭日历屏保，再接 USB。
+先运行 .\Install-KindleCalendarDual.ps1 -UsbRoot 'F:\' 做预检（改成实际盘符）。
+通过后再加 -Apply 安装。脚本在电脑端备份三份旧文件。
+弹出 USB 后，到 KUAL 的「日历屏保」里启用「原生与 KOReader 自动切换」。
+更多兼容性与复测步骤见仓库 README。

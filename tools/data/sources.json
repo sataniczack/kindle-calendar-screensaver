@@ -1,0 +1,71 @@
+{
+  "hko": {
+    "hko-2026.csv": {
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/calendar/nongli_calendar_2026.csv",
+      "sha256": "8b2892b0e04faa632f09ea36ffee29e67b4427b85a18708d907d88d8be452b98"
+    },
+    "hko-2027.csv": {
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/calendar/nongli_calendar_2027.csv",
+      "sha256": "11de6b80c61769851aa579af009dc728ca4c544b75b9a0a466ef36446c6bb4fe"
+    },
+    "hko-2028.csv": {
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/calendar/nongli_calendar_2028.csv",
+      "sha256": "49304a711e0e57db7b8b2733159e735550febb17c1a4998a3cd9179dad78bd8a"
+    },
+    "hko-terms-2026.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt",
+      "sha256": "29ef9c43977a69681ef770d0c264e4226692f21f3febc3d16a4ee5c8aa06c60c"
+    },
+    "hko-terms-2027.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt",
+      "sha256": "3754bb79f07ea3dc0d355c7e5da1770bc9bb02ac26bf2e7633692703177f9a17"
+    },
+    "hko-terms-2028.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt",
+      "sha256": "22384e96b87353363be3c4c0d11d4c14988ab4f15335ce2b5cfdb0c411fbed65"
+    },
+    "hko-terms-2029.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2029e.txt",
+      "sha256": "7aaab28de4a750dea991f6308a69e9361e8219827f53dfce225ff5f7f6b77e0a"
+    },
+    "hko-terms-2030.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2030e.txt",
+      "sha256": "6235122d90c2934cb6aef2f5702988ec13c03d4fd4459e1b160dc15d49788423"
+    },
+    "hko-terms-2031.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2031e.txt",
+      "sha256": "20ae7b108634f677e6283c920fd5106964b8b5fba2aecd16bba07b0b3533f295"
+    },
+    "hko-terms-2032.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2032e.txt",
+      "sha256": "6ba28a15663ae9c7f460eaa823ebe134ba195fcb6b7337e619d511df1899b258"
+    },
+    "hko-terms-2033.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2033e.txt",
+      "sha256": "f7937894bf740a8b3fa1b348ba718b2cd7d017ae743018a01c138e1c765c4fee"
+    },
+    "hko-terms-2034.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2034e.txt",
+      "sha256": "a73bc77280d0dd6cc860cdc9e69cc199877e4b92d4a6f9ecd713a2e15ec43138"
+    },
+    "hko-terms-2035.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2035e.txt",
+      "sha256": "8653abef97319f541a403ce39583b4c3585256a250acdc9eb11a6412be0584db"
+    },
+    "hko-terms-2036.txt": {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2036e.txt",
+      "sha256": "db2d70ab2ef6747467c4df2c63ef3a93c582525dc7f64f99811135441168fa85"
+    }
+  },
+  "usno_checkpoints": {
+    "2026-11-18": 57,
+    "2026-12-03": 30,
+    "2027-02-28": 51,
+    "2028-02-29": 12,
+    "2028-12-31": 100
+  },
+  "original_font_sha256": {
+    "NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb"
+  }
+}
